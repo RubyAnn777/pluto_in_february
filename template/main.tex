@@ -1,0 +1,115 @@
+\documentclass[12pt]{article}
+\input{preamble}
+
+\begin{document}
+
+\begin{titlepage}
+\title{%
+  \includegraphics[width=0.50\textwidth]{logo}\\[2ex]
+  Title%
+}
+\author{Team #}
+\maketitle
+\begin{abstract}
+\noindent Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\\
+
+
+\bigskip
+\end{abstract}
+\setcounter{page}{0}
+\thispagestyle{empty}
+\end{titlepage}
+
+\clearpage
+
+\AddToShipoutPictureFG{%
+  \begin{tikzpicture}[remember picture,overlay]
+    \node[
+      anchor=south east,
+      inner sep=0,
+      xshift=-2.3cm,
+      yshift=1cm
+    ] at (current page.south east)
+      {\includegraphics[width=5cm]{logo.png}};
+  \end{tikzpicture}%
+}
+
+\pagebreak \newpage
+
+\doublespacing
+
+
+\section{Section 1} \label{sec:sec1}
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+
+\section{Section 2} \label{sec:sec2}
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+
+\section{Section 3} \label{sec:sec3}
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+
+\begin{equation}
+  Y_{it} = \gamma_0 + \gamma_1 X_{it}+ \varepsilon_{it
+  }
+\end{equation}
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+
+\section{Section 4} \label{sec:sec4}
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+
+\section{Section 5} \label{sec:sec5}
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+
+\section{Conclusions} \label{sec:conclusion}
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+
+\clearpage
+\singlespacing
+\setlength\bibsep{5pt}
+\bibliographystyle{apalike}
+\bibliography{references}
+
+
+\clearpage
+
+\onehalfspacing
+
+\section*{Figures and Tables} \label{sec:figtab}
+\addcontentsline{toc}{section}{Figures and Tables}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=.6\textwidth]{fig1}
+  \caption{Figure Title}
+  \label{fig:pic}
+  \vspace{0.75em}
+  \begin{minipage}{0.85\textwidth}
+    \footnotesize
+    \textit{Notes:} figure notes.
+  \end{minipage}
+\end{figure}
+
+\clearpage
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=.6\textwidth, keepaspectratio]{fig2}
+  \caption{Figure Title}
+  \label{fig:pic1}
+  \vspace{0.75em}
+  \begin{minipage}{0.85\textwidth}
+    \footnotesize
+    \textit{Notes:} figure notes.
+  \end{minipage}
+\end{figure}
+
+\clearpage
+
+\end{document}

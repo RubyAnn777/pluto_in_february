@@ -45,11 +45,13 @@ premium subscription.
 ## Preliminary round (remote, 48 hours)
 
 - The 48 hours start when the prompt email arrives. Different slots get different prompts.
-- Submit by replying to the prompt email (to ai.conometrics@unibocconi.it) with a ZIP named with the
-  team code. Aim to submit at least 30 minutes early. Late papers are not judged.
+- Submit by replying to the prompt email (to ai.conometrics@unibocconi.it) with
+  `Submission_[teamcode].zip`. Aim to submit at least 30 minutes early. Late papers are not judged.
 - ZIP contents: the paper as PDF, plus a replication package (README, all code, all datasets
   allowed by their licences). The package must run; replication failures can be penalised.
-- Use the organisers' LaTeX template.
+- Use the organisers' LaTeX template (copy in `template/`: 12pt article, natbib + apalike,
+  booktabs/threeparttable, title page with logo and `Team #`, double-spaced body, references, then a
+  "Figures and Tables" section holding every float).
 - **Length:** main text (introduction to conclusions) max 15 pages; whole document max 30 pages.
   Shorter is rewarded. Front page, table of contents, AI use section, appendix and references don't
   count toward the 15. **All tables and figures go in the appendix.**
@@ -144,10 +146,27 @@ Enforcement: organisers build a benchmark of AI-suggested research questions and
 compare papers against it. Prose is not screened for AI authorship. AI does not grade. The amount of
 permitted AI use does not change the score.
 
+## What the sample prompts look like
+
+Two sample preliminary prompts are in `samples/prompts/` (Tourism, Labour). Each one:
+- asks for **one clearly defined causal question** in a broad area, explicit about the identifying
+  variation, with defended identifying assumptions;
+- opens with 3 to 4 literature strands as examples (you don't have to follow them);
+- lists data: sometimes a dataset distributed to teams (the Labour prompt ships an INPS 7.5% worker
+  sample, Italy 2005 to 2017, worker-contract spells), replication packages of cited papers, and public
+  sources (the Tourism prompt lists Inside Airbnb, MappaRoma, Rome's SUAP business register);
+- requires at least one dataset from its Data section to be integral to the analysis.
+
+So the 48 hours reward a pipeline that can quickly load, clean and merge unfamiliar admin or scraped
+data, and run standard designs (DiD and event studies, IV, RD, panel fixed effects) with clean tables.
+
+Note: the site's "Sample Papers" link currently serves an older draft of the preliminary rulebook,
+not papers. That draft was stricter in places (disqualification for broken replication or reused prior
+work; dropping highest and lowest reviewer scores) and looser on university-licensed data. Go by the
+current rulebook in `samples/rulebooks/`.
+
 ## Still to collect
 
-- The organisers' LaTeX template (template_paper.zip) and the sample prompts (sample_prompt.zip)
-  from the preliminary-round page. Add them under `template/` and `samples/`.
 - The list of authorised AI tools, once the organisers publish or send it.
 - The General Regulations (Articles 4, 5, 7, 8, 9 are referenced for accessibility, data/technical
   incidents, late submission, complaints and plagiarism); not linked on the site yet.

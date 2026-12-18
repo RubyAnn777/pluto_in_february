@@ -2,7 +2,7 @@
 
 This repo is Ruby's team workspace for the Bocconi **AI.conometrics Challenge 2027**: a 48-hour remote
 causal-inference paper (preliminary, Jan to Feb 2027) and a one-day paper plus presentation final in
-Milan (15 to 17 Apr 2027). Full rules, dates and criteria: `docs/challenge-context.md`. Read it first.
+Milan (15 to 17 Apr 2027). Full rules, dates and criteria: `docs/challenge-context.md`. Read it first. Official LaTeX template: `template/`. Rulebooks and sample prompts: `samples/`.
 
 ## The AI Rulebook binds Claude. Follow it strictly.
 
